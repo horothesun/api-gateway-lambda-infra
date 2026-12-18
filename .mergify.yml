@@ -2,7 +2,7 @@ pull_request_rules:
 
 - name: Automatically approve bot PRs
   conditions: &base_merge_conditions
-  - status-success=Validate
+  - check-success=Validate
   - author=horothesun-renovate[bot]
   actions:
     review:
